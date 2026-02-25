@@ -1,0 +1,31 @@
+{
+  "model_version": "ckd_xgb_v3",
+  "threshold": 0.1928,
+  "columns_final_after_ohe": [
+    "Gender",
+    "Age",
+    "Household Income (5th Decile)",
+    "Education Level",
+    "Energy",
+    "Protein",
+    "Fat",
+    "Carbohydrate",
+    "Calcium",
+    "Phosphorus",
+    "Iron",
+    "Potassium",
+    "Sodium",
+    "Niacin",
+    "Vitamin C",
+    "Retinol",
+    "Beta-Carotene",
+    "Aerobic Physical Activity",
+    "Hypertension Status",
+    "Obesity Status",
+    "Diabetes Status",
+    "Cholesterol",
+    "Dietary Fiber",
+    "Current Smoker",
+    "Current Drinking"
+  ]
+}

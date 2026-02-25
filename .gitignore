@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment (매우 큰 폴더!)
+flask/ckd_env/
+venv/
+env/
+ENV/
+
+# Logs
+*.log
+flask/nohup.out
+flask/logs/*.log
+
+# 실행 중 생성되는 이미지 출력
+flask/outputs/
+flask/outputs_lab/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 데이터 파일 (용량이 큰 경우)
+*.csv
+*.tar
+*.tar.gz
+
+# 기타
+기타파일/
+.claude/
