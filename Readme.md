@@ -22,7 +22,7 @@ nohup python app.py &        # Background mode
 
 ### 6. Access Web App
 ```
-http://localhost:5000
+[http://localhost:5000](http://168.131.30.67:8089/)
 ```
 
 ## Models
