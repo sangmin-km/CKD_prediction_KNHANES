@@ -36,7 +36,7 @@ nohup python app.py &        # Background mode
 ```
 
 ### 7. Access Web App
-[[http://168.131.30.67:8089/](http://168.131.30.57:8089/)](http://168.131.30.67:8089)
+(http://168.131.30.67:8089)
 
 ## Models
 - **Nutrition Model**: Predicts CKD risk from nutritional intake data
